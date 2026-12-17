@@ -92,6 +92,7 @@ def build_html(user):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="2gaE8UEWShriOVGkaRD2EnGz1HcJfZ1vMxNDy2mJelA" />
   <title>{display_name} — Open Source Projects</title>
   <meta name="description" content="{bio}">
   <link rel="canonical" href="{SITE_URL}/">
